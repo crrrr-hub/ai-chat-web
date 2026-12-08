@@ -1,4 +1,4 @@
-# 鸿芯 AI 助手（Web 端）
+# AI 助手（Web 端）
 
 对标 DeepSeek 网页版的轻量 AI 对话应用：FastAPI 提供 SSE 流式接口，Vue 3 + Vite 实现打字机式输出，支持多轮对话、图片上传提问和 Markdown 渲染。
 

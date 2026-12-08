@@ -5,7 +5,7 @@
       <div class="top-inner">
         <div class="brand">
           <span class="logo"><svg viewBox="0 0 24 24" width="20" height="20"><path :d="whalePath" fill="#fff" /></svg></span>
-          <span class="brand-name">鸿芯AI<em class="brand-tag">课程演示</em></span>
+          <span class="brand-name">AI助手<em class="brand-tag">课程演示</em></span>
         </div>
         <div class="top-right">
           <button v-if="!server.ok && !server.checking" class="btn-retry" @click="checkServer">重新检测</button>
@@ -156,7 +156,7 @@
           v-model="input"
           rows="1"
           class="input"
-          :placeholder="attach ? '描述图片内容，或直接发送…' : '给鸿芯AI发送消息…'"
+          :placeholder="attach ? '描述图片内容，或直接发送…' : '给AI助手发送消息…'"
           @input="resizeInput"
           @keydown="onKeydown"
         ></textarea>
